@@ -1,0 +1,38 @@
+# Binary
+driftguard
+driftguard.exe
+
+# Build artifacts
+dist/
+
+# Vendor
+vendor/
+
+# Go workspace
+go.work
+go.work.sum
+
+# Test cache
+*.test
+*.out
+
+# Coverage
+coverage.txt
+coverage.html
+
+# Environment
+.env
+.env.*
+
+# Baselines (user-generated data)
+baselines/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
